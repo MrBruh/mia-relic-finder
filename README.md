@@ -7,6 +7,24 @@ close you are without telling you *where*.
 You stand at a position, record the feedback level, and the tool narrows down where
 the target can be. Repeat from a few spots and the estimate converges.
 
+![Demo: candidate cloud converging on a target](docs/demo.png)
+
+> *The candidate cloud (colored points) after a few readings. Green triangles are the
+> positions you took readings from; the cyan star is the current best estimate.*
+
+## Background
+
+This was built for a **Made in Abyss**–themed Minecraft server, where valuable relics
+could only be found by ear: a relic locator played different sounds depending on how
+close you were, slowly changing as you moved — but never telling you the direction.
+Pinpointing a relic by sound alone is tedious, so this tool turns those coarse
+"warmer / colder" audio cues into actual coordinates. Take a few readings from
+different spots, feed in the distance band each one implies, and the tool triangulates
+where the relic must be.
+
+The approach is generic, though — anything that gives you distance-only feedback from
+known positions can be located this way.
+
 ## How it works
 
 It's a [particle filter](https://en.wikipedia.org/wiki/Particle_filter). The space
