@@ -82,3 +82,7 @@ A matplotlib window opens with a live 3D view.
 Readings are saved to `readings.json` automatically and reloaded on the next launch,
 so you can close the window and pick up where you left off. This file is per-user
 runtime state and is git-ignored.
+
+## License
+
+[MIT](LICENSE) — free to reuse, modify, and redistribute, with attribution.
